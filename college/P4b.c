@@ -9,9 +9,9 @@ vi) Search by key
 vii) Search by position  
 viii) Reverse the contents.*/
 
+
+
 //Dynamic memory allocation
-
-
 #include <stdio.h>
 #include <stdlib.h>
 

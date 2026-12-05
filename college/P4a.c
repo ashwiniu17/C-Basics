@@ -8,10 +8,9 @@ v) Insert by order
 vi) Search by key  
 vii) Search by position  
 viii) Reverse the contents.*/
+
+
 //Static memory allocation
-
-
-
 #include <stdio.h>
 
 #define MAX 100
